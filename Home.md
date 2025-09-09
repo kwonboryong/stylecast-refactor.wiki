@@ -7,7 +7,7 @@
 
 <img src="https://github.com/user-attachments/assets/ea249225-ad1a-4011-b9e7-42d578221886" alt="룩북 스크린샷 A" width="900">
 
-<img src="https://github.com/user-attachments/assets/6edff724-3f28-4252-be7f-f3d7b9a8099d" alt="룩북 스크린샷 B" width="900">
+<img width="900" alt="룩북 - 접근성 axe 이슈 개선" src="https://github.com/user-attachments/assets/aa1e215f-6209-4954-ae6b-1ada62ee4a41" />
 
 
 
