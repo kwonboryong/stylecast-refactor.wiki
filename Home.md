@@ -4,8 +4,7 @@
   <img src="https://github.com/user-attachments/assets/8a3144ac-4534-4f72-bdf3-d1daa7bacb68" alt="룩북 퍼포먼스 상세 점수" width="49%" />
 </p>
 
-
-<img src="https://github.com/user-attachments/assets/ea249225-ad1a-4011-b9e7-42d578221886" alt="룩북 스크린샷 A" width="900">
+<img src="https://github.com/user-attachments/assets/157ad625-6f6f-416b-9bd0-c1feac333869" alt="룩북 스크린샷 A" width="900">
 
 <img width="900" alt="룩북 - 접근성 axe 이슈 개선" src="https://github.com/user-attachments/assets/aa1e215f-6209-4954-ae6b-1ada62ee4a41" />
 
