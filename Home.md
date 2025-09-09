@@ -1,3 +1,15 @@
+
+<img width="2869" height="1449" alt="룩북 퍼포먼스 점수" src="https://github.com/user-attachments/assets/08d4d867-8bb7-49cf-b482-094350581966" />
+<img width="2874" height="1448" alt="룩북 퍼포먼스 상세 점수" src="https://github.com/user-attachments/assets/8a3144ac-4534-4f72-bdf3-d1daa7bacb68" />
+
+
+
+<img width="1488" height="547" alt="스크린샷 2025-09-05 193239" src="https://github.com/user-attachments/assets/ea249225-ad1a-4011-b9e7-42d578221886" />
+
+<img width="1488" height="547" alt="스크린샷 2025-09-05 193239" src="https://github.com/user-attachments/assets/6edff724-3f28-4252-be7f-f3d7b9a8099d" />
+
+
+
 상세 변경 내역
 
 1. Login – 상태 관리 최적화 (useReducer + 커스텀 훅)
